@@ -8,7 +8,7 @@ http://docs.nuget.org/docs/creating-packages/using-a-gui-to-build-packages
 ## Edit Package Metadata
 
 * Id:Alhambra
-* Version:0.0.1
+* Version:0.0.2
 * Title:Alhambra DBHelper
 * Authors:ledsun
 * Project Url:https://github.com/ledsun/Alhambra
