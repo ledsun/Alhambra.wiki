@@ -3,10 +3,18 @@
 releaseビルドで作成します。
 
 ## Command-Line Utilityを使います。
-
+### pack
 ```
 nuget pack
 ```
+
+### push
+```
+nuget setApiKey YOPUR_API_KEY  -Source nuget.org
+nuget push Alhambra.0.0.xx.nupkg -Source nuget.org
+```
+
+----
 
 ## Package Explorerを使います。
 http://docs.nuget.org/docs/creating-packages/using-a-gui-to-build-packages
