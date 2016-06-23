@@ -2,6 +2,12 @@
 
 releaseビルドで作成します。
 
+## Command-Line Utilityを使います。
+
+```
+nuget pack
+```
+
 ## Package Explorerを使います。
 http://docs.nuget.org/docs/creating-packages/using-a-gui-to-build-packages
 
